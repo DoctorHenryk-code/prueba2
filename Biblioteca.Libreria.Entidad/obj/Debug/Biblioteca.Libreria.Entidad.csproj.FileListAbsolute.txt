@@ -1,0 +1,12 @@
+E:\bi_final\Sistema_Web_Biblioteca\Biblioteca.Libreria.Entidad\bin\Debug\Biblioteca.Libreria.Entidad.dll
+E:\bi_final\Sistema_Web_Biblioteca\Biblioteca.Libreria.Entidad\bin\Debug\Biblioteca.Libreria.Entidad.pdb
+E:\bi_final\Sistema_Web_Biblioteca\Biblioteca.Libreria.Entidad\obj\Debug\Biblioteca.Libreria.Entidad.csproj.AssemblyReference.cache
+E:\bi_final\Sistema_Web_Biblioteca\Biblioteca.Libreria.Entidad\obj\Debug\Biblioteca.Libreria.Entidad.csproj.CoreCompileInputs.cache
+E:\bi_final\Sistema_Web_Biblioteca\Biblioteca.Libreria.Entidad\obj\Debug\Biblioteca.Libreria.Entidad.dll
+E:\bi_final\Sistema_Web_Biblioteca\Biblioteca.Libreria.Entidad\obj\Debug\Biblioteca.Libreria.Entidad.pdb
+C:\Users\USUARIO\Downloads\bi_final\bi_final\Sistema_Web_Biblioteca\Biblioteca.Libreria.Entidad\bin\Debug\Biblioteca.Libreria.Entidad.dll
+C:\Users\USUARIO\Downloads\bi_final\bi_final\Sistema_Web_Biblioteca\Biblioteca.Libreria.Entidad\bin\Debug\Biblioteca.Libreria.Entidad.pdb
+C:\Users\USUARIO\Downloads\bi_final\bi_final\Sistema_Web_Biblioteca\Biblioteca.Libreria.Entidad\obj\Debug\Biblioteca.Libreria.Entidad.csproj.AssemblyReference.cache
+C:\Users\USUARIO\Downloads\bi_final\bi_final\Sistema_Web_Biblioteca\Biblioteca.Libreria.Entidad\obj\Debug\Biblioteca.Libreria.Entidad.csproj.CoreCompileInputs.cache
+C:\Users\USUARIO\Downloads\bi_final\bi_final\Sistema_Web_Biblioteca\Biblioteca.Libreria.Entidad\obj\Debug\Biblioteca.Libreria.Entidad.dll
+C:\Users\USUARIO\Downloads\bi_final\bi_final\Sistema_Web_Biblioteca\Biblioteca.Libreria.Entidad\obj\Debug\Biblioteca.Libreria.Entidad.pdb
